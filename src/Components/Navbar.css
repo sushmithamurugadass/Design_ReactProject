@@ -1,0 +1,20 @@
+.Navbar{
+    margin: auto;
+}
+
+.brand{
+    color:rgba(42, 42, 226, 0.86);
+    font-weight:bold;
+    font-size:30px;
+    font-family: sans-serif;
+    /* margin-left:30px; */
+    padding-left: 50px;
+}
+.options a{
+    justify-content:space-evenly;
+    color:black;
+    font-family: sans-serif;
+    margin-right: 100px;
+    
+
+}

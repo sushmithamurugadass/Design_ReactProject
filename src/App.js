@@ -1,24 +1,40 @@
 import logo from './logo.svg';
 import './App.css';
+import Navbar from './Components/Navbar';
+import Content from './Components/Content';
+import Stateeg from './Stateeg';
+import Counter from './Counter';
+import Props from './Property';
+import Condition from './Condition';
+import Welcome from './Welcome';
+import Conditionrendering from './Conditionrendering';
+import {BrowserRouter,Routes,Route} from "react-router-dom"
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <div>
+      <BrowserRouter>
+      <Routes>
+        <Route path='/condition' element={<><Navbar/><Content/></>}>
+
+        </Route>
+
+        <Route></Route>
+      </Routes>
+      </BrowserRouter>
+     
+
+
+      {/* <Navbar/>
+      <Content/> */}
+     {/* <Stateeg/> */}
+      {/* <Counter/> */}
+      
+     {/* <Props name="Sushmitha" age={23} gender="Female" place="Kerala"/> */}
+     {/* <Condition/> */}
+     {/* <Welcome/> */}
+     {/* <Conditionrendering/> */}
+    </div> 
   );
 }
 

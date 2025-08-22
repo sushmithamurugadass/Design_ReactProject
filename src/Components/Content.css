@@ -1,0 +1,35 @@
+.text{
+  
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center; */
+ 
+  
+  text-align: left;
+padding:200px;
+font-size: large;
+
+}
+.body{
+    margin-top: 30px;
+    color:rgb(46, 43, 43);
+}
+
+.btn-group{
+    display: flex;
+    
+}
+.View{
+    height:50px;
+    width:190px;
+    font-weight: bold;
+  
+   
+
+}
+.doc{
+     border-radius: 6px;
+     background-color:lightgray;
+     color:rgb(12, 12, 128);
+
+}
